@@ -1,6 +1,6 @@
 -r requirements.in
 pytest>=9.2.0,<10
-ruff>=0.11,<1
+ruff>=0.17.6,<1
 pip-tools>=7.4,<8
 pytest-playwright>=0.7,<1
 axe-playwright-python>=0.1.8,<0.2
